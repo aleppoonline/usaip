@@ -1,1 +1,1 @@
-smoke-contributed-exclusive-chassis.trycloudflare.com
+bryant-navy-instance-cell.trycloudflare.com
